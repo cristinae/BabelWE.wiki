@@ -24,9 +24,7 @@
          238.872  es-en/newsCommentary11.en-es.es.wplb
 
       20.085.257  es/WP.es.wplb
-
-      TODO: add gigaword
-
+      30.165.906  es/gigawordRaw.wplb
 
 **English**
 
