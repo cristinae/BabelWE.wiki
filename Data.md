@@ -53,5 +53,6 @@
     $ wc -l *.de.wplb
 
        4.528.303  de/general.de-xx.tc2.short.de.wplb
+      39.035.470  de/WP.tc.de.wplb
 
 
